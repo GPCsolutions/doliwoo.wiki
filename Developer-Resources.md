@@ -4,6 +4,14 @@ WordPress
 
 [Developer Documentation](https://codex.wordpress.org)
 
+WP-CLI
+------
+Command line tools for managing WordPress.
+
+[Website](http://wp-cli.org/)
+
+[Plugin Unit Tests](https://github.com/wp-cli/wp-cli/wiki/Plugin-Unit-Tests)
+
 WooCommerce
 -----------
 [Website](http://www.woothemes.com/woocommerce)
