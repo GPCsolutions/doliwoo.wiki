@@ -1,5 +1,8 @@
 # Develop branch status
 
+## Travis CI
+[![Build Status](https://travis-ci.org/GPCsolutions/doliwoo.svg?branch=develop)](https://travis-ci.org/GPCsolutions/doliwoo)
+
 ## Scrutinizer
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/GPCsolutions/doliwoo/badges/quality-score.png?b=develop)](https://scrutinizer-ci.com/g/GPCsolutions/doliwoo/?branch=develop)
 [![Code Coverage](https://scrutinizer-ci.com/g/GPCsolutions/doliwoo/badges/coverage.png?b=develop)](https://scrutinizer-ci.com/g/GPCsolutions/doliwoo/?branch=develop)
