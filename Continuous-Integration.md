@@ -10,3 +10,6 @@
 
 ## Coveralls
 [![Coverage Status](https://coveralls.io/repos/GPCsolutions/Doliwoo/badge.svg)](https://coveralls.io/r/GPCsolutions/Doliwoo)
+
+## drone.io
+[![Build Status](https://drone.io/github.com/GPCsolutions/doliwoo/status.png)](https://drone.io/github.com/GPCsolutions/doliwoo/latest)
