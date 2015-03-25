@@ -1,0 +1,1 @@
+[Product fields support matrix](https://docs.google.com/a/gpcsolutions.fr/spreadsheets/d/1wB6MFY5JZ9cAmmCOsirurGYlLO7vyrtGdhblPnPpwug/edit#gid=0)
