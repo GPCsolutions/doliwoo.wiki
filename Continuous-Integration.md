@@ -3,6 +3,9 @@
 ## Travis CI
 [![Build Status](https://travis-ci.org/GPCsolutions/doliwoo.svg?branch=develop)](https://travis-ci.org/GPCsolutions/doliwoo)
 
+## Solano CI
+[![](https://ci.solanolabs.com:443/rdoursenaud/doliwoo/badges/branches/develop?badge_token=94a0cc7f57a130ca2016ae10822290e420936eef)](https://ci.solanolabs.com:443/rdoursenaud/doliwoo/suites/318031)
+
 ## Scrutinizer
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/GPCsolutions/doliwoo/badges/quality-score.png?b=develop)](https://scrutinizer-ci.com/g/GPCsolutions/doliwoo/?branch=develop)
 [![Code Coverage](https://scrutinizer-ci.com/g/GPCsolutions/doliwoo/badges/coverage.png?b=develop)](https://scrutinizer-ci.com/g/GPCsolutions/doliwoo/?branch=develop)
